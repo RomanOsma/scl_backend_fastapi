@@ -23,6 +23,21 @@ graph TD
     E[Alembic] -->|Migraciones| C
 ```
 
+## ⚡ Inicio rápido
+
+```bash
+git clone https://github.com/RomanOsma/scl_backend_fastapi.git
+cd scl_backend_fastapi
+python -m venv venv
+# Windows: venv\Scripts\activate   |   macOS/Linux: source venv/bin/activate
+pip install -r requirements.txt
+# Configura tu PostgreSQL en .env (ver Configuración y Despliegue más abajo)
+alembic upgrade head
+uvicorn app.main:app --reload
+```
+
+La API queda en `http://localhost:8000` y su documentación interactiva (Swagger) en `http://localhost:8000/docs`. Frontend asociado: [scl_frontend_django](https://github.com/RomanOsma/scl_frontend_django).
+
 ## 🚀 Características Principales
 
 - ✅ API RESTful con FastAPI
